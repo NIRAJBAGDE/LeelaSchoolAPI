@@ -1,0 +1,11 @@
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\API-LeelaSchool.exe
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\API-LeelaSchool.dll
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\API-LeelaSchool.deps.json
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\API-LeelaSchool.runtimeconfig.json
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\API-LeelaSchool.pdb
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\API-leela-school\API-LeelaSchool\API-LeelaSchool\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

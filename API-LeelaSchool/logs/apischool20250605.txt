@@ -1,0 +1,91 @@
+2025-06-05 20:34:36.914 +05:30 [WRN] The WebRootPath was not found: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool\wwwroot. Static files may be unavailable.
+2025-06-05 20:34:37.133 +05:30 [INF] Now listening on: https://localhost:7171
+2025-06-05 20:34:37.137 +05:30 [INF] Now listening on: http://localhost:5024
+2025-06-05 20:34:37.406 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-05 20:34:37.409 +05:30 [INF] Hosting environment: Development
+2025-06-05 20:34:37.411 +05:30 [INF] Content root path: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool
+2025-06-05 20:34:37.914 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger - null null
+2025-06-05 20:34:38.122 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger - 301 0 null 213.1944ms
+2025-06-05 20:34:38.130 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/index.html - null null
+2025-06-05 20:34:38.225 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/index.html - 200 null text/html;charset=utf-8 95.195ms
+2025-06-05 20:34:38.248 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/swagger-ui.css - null null
+2025-06-05 20:34:38.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/index.js - null null
+2025-06-05 20:34:38.250 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/index.css - null null
+2025-06-05 20:34:38.279 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/index.js - 200 null application/javascript;charset=utf-8 26.3326ms
+2025-06-05 20:34:38.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/swagger-ui-standalone-preset.js - null null
+2025-06-05 20:34:38.293 +05:30 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2025-06-05 20:34:38.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/swagger-ui-bundle.js - null null
+2025-06-05 20:34:38.298 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/index.css - 200 202 text/css 48.5801ms
+2025-06-05 20:34:38.252 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-05 20:34:38.316 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-06-05 20:34:38.316 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-06-05 20:34:38.263 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_vs/browserLink - null null
+2025-06-05 20:34:38.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 78.8969ms
+2025-06-05 20:34:38.328 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/swagger-ui-standalone-preset.js - 200 229223 text/javascript 76.5454ms
+2025-06-05 20:34:38.328 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/swagger-ui.css - 200 154949 text/css 80.4009ms
+2025-06-05 20:34:38.355 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-06-05 20:34:38.361 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/swagger-ui-bundle.js - 200 1466908 text/javascript 109.3784ms
+2025-06-05 20:34:38.425 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_vs/browserLink - 200 null text/javascript; charset=UTF-8 162.6097ms
+2025-06-05 20:34:38.655 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - null null
+2025-06-05 20:34:38.692 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/favicon-32x32.png - null null
+2025-06-05 20:34:38.697 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-06-05 20:34:38.702 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/favicon-32x32.png - 200 628 image/png 9.8733ms
+2025-06-05 20:34:38.787 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 132.2107ms
+2025-06-05 20:35:11.160 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/WeatherForecast - null null
+2025-06-05 20:35:11.196 +05:30 [INF] Executing endpoint 'API_LeelaSchool.Controllers.WeatherForecastController.Get (API-LeelaSchool)'
+2025-06-05 20:35:11.245 +05:30 [INF] Route matched with {action = "Get", controller = "WeatherForecast"}. Executing controller action with signature System.Collections.Generic.IEnumerable`1[API_LeelaSchool.WeatherForecast] Get() on controller API_LeelaSchool.Controllers.WeatherForecastController (API-LeelaSchool).
+2025-06-05 20:35:11.268 +05:30 [INF] Executing ObjectResult, writing value of type 'API_LeelaSchool.WeatherForecast[]'.
+2025-06-05 20:35:11.330 +05:30 [INF] Executed action API_LeelaSchool.Controllers.WeatherForecastController.Get (API-LeelaSchool) in 67.2668ms
+2025-06-05 20:35:11.339 +05:30 [INF] Executed endpoint 'API_LeelaSchool.Controllers.WeatherForecastController.Get (API-LeelaSchool)'
+2025-06-05 20:35:11.344 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/WeatherForecast - 200 null application/json; charset=utf-8 186.246ms
+2025-06-05 21:02:48.608 +05:30 [WRN] The WebRootPath was not found: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool\wwwroot. Static files may be unavailable.
+2025-06-05 21:02:48.844 +05:30 [INF] Now listening on: https://localhost:7171
+2025-06-05 21:02:48.846 +05:30 [INF] Now listening on: http://localhost:5024
+2025-06-05 21:02:48.978 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-05 21:02:48.981 +05:30 [INF] Hosting environment: Development
+2025-06-05 21:02:49.008 +05:30 [INF] Content root path: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool
+2025-06-05 21:02:49.370 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-05 21:02:49.371 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_vs/browserLink - null null
+2025-06-05 21:02:49.415 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 56.9898ms
+2025-06-05 21:02:49.466 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_vs/browserLink - 200 null text/javascript; charset=UTF-8 109.4215ms
+2025-06-05 21:02:49.996 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - null null
+2025-06-05 21:02:50.144 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 148.3968ms
+2025-06-05 21:03:00.816 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/smtp/index.aspx - null null
+2025-06-05 21:03:00.955 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/smtp/index.aspx - 404 0 null 139.5397ms
+2025-06-05 21:03:00.968 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7171/smtp/index.aspx, Response status code: 404
+2025-06-05 21:03:07.019 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/smtptester/index.aspx - null null
+2025-06-05 21:03:07.041 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/smtptester/index.aspx - 404 0 null 22.2148ms
+2025-06-05 21:03:07.049 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7171/smtptester/index.aspx, Response status code: 404
+2025-06-05 21:03:22.112 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/smtptester/index.aspx - null null
+2025-06-05 21:03:22.121 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/smtptester/index.aspx - 404 0 null 8.9997ms
+2025-06-05 21:03:22.130 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7171/smtptester/index.aspx, Response status code: 404
+2025-06-05 21:04:27.330 +05:30 [WRN] The WebRootPath was not found: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool\wwwroot. Static files may be unavailable.
+2025-06-05 21:04:27.494 +05:30 [INF] Now listening on: https://localhost:7171
+2025-06-05 21:04:27.498 +05:30 [INF] Now listening on: http://localhost:5024
+2025-06-05 21:04:27.591 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-05 21:04:27.593 +05:30 [INF] Hosting environment: Development
+2025-06-05 21:04:27.595 +05:30 [INF] Content root path: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool
+2025-06-05 21:04:28.099 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_vs/browserLink - null null
+2025-06-05 21:04:28.099 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-05 21:04:28.148 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 58.0405ms
+2025-06-05 21:04:28.187 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_vs/browserLink - 200 null text/javascript; charset=UTF-8 98.8145ms
+2025-06-05 21:04:28.379 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - null null
+2025-06-05 21:04:28.535 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 155.6884ms
+2025-06-05 21:05:04.989 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/API-LeelaSchool/smtptester - null null
+2025-06-05 21:05:05.155 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/API-LeelaSchool/smtptester - 404 0 null 167.1001ms
+2025-06-05 21:05:05.170 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7171/API-LeelaSchool/smtptester, Response status code: 404
+2025-06-05 21:05:10.958 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/API-LeelaSchool/smtptester/index.aspx - null null
+2025-06-05 21:05:10.983 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/API-LeelaSchool/smtptester/index.aspx - 404 0 null 24.935ms
+2025-06-05 21:05:10.991 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7171/API-LeelaSchool/smtptester/index.aspx, Response status code: 404
+2025-06-05 21:22:44.467 +05:30 [WRN] The WebRootPath was not found: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool\wwwroot. Static files may be unavailable.
+2025-06-05 21:22:44.627 +05:30 [INF] Now listening on: https://localhost:7171
+2025-06-05 21:22:44.630 +05:30 [INF] Now listening on: http://localhost:5024
+2025-06-05 21:22:44.720 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-05 21:22:44.723 +05:30 [INF] Hosting environment: Development
+2025-06-05 21:22:44.725 +05:30 [INF] Content root path: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool
+2025-06-05 21:22:45.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_vs/browserLink - null null
+2025-06-05 21:22:45.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-05 21:22:45.443 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 60.8677ms
+2025-06-05 21:22:45.481 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_vs/browserLink - 200 null text/javascript; charset=UTF-8 99.7362ms
+2025-06-05 21:22:45.583 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - null null
+2025-06-05 21:22:45.768 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 185.9178ms

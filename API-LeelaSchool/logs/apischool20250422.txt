@@ -1,0 +1,11 @@
+2025-04-22 09:31:41.844 +05:30 [INF] Now listening on: https://localhost:7171
+2025-04-22 09:31:41.889 +05:30 [INF] Now listening on: http://localhost:5024
+2025-04-22 09:31:41.975 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-04-22 09:31:41.977 +05:30 [INF] Hosting environment: Development
+2025-04-22 09:31:41.980 +05:30 [INF] Content root path: C:\Users\NIRAJ BAGDE\source\repos\LeelaSchoolAPI_New\API-LeelaSchool\API-LeelaSchool
+2025-04-22 09:31:43.282 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - null null
+2025-04-22 09:31:43.282 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/_vs/browserLink - null null
+2025-04-22 09:31:43.327 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 44.4734ms
+2025-04-22 09:31:43.443 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/_vs/browserLink - 200 null text/javascript; charset=UTF-8 170.2388ms
+2025-04-22 09:31:43.538 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - null null
+2025-04-22 09:31:43.743 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7171/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 205.536ms

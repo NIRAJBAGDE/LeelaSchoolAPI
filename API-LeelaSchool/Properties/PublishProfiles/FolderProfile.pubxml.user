@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\NIRAJ BAGDE\source\repos\apipublish</_PublishTargetUrl>
+    <History>True|2025-06-05T15:39:26.3667913Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="smtptester/index.aspx">
+      <publishTime>06/05/2025 21:01:43</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
